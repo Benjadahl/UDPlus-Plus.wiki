@@ -9,11 +9,11 @@ For immediate changes see the [issues section](https://github.com/Benjadahl/UDPl
 * Homework Marking
 * Hiding already delivered assignments
 * Making assignments automatically sort after delivery date
+* Customizable themes [BETA]
 
 ***
 
 ### To be Done
 
-* Customizable themes
 * Import/Export themes
 * Homework list
