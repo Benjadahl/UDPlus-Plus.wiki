@@ -17,3 +17,4 @@ For immediate changes see the [issues section](https://github.com/Benjadahl/UDPl
 
 * Import/Export themes
 * Homework list
+* Firefox Support
