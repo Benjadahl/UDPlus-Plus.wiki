@@ -5,7 +5,6 @@ For immediate changes see the [issues section](https://github.com/Benjadahl/UDPl
 
 ### Finished Features
 * General Themes
-* Firefox Support
 * Homework Marking
 * Hiding already delivered assignments
 * Making assignments automatically sort after delivery date
