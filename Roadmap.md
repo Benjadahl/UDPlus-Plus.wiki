@@ -9,6 +9,7 @@ For immediate changes see the [issues section](https://github.com/Benjadahl/UDPl
 * Hiding already delivered assignments
 * Making assignments automatically sort after delivery date
 * Customizable themes [BETA]
+* Firefox Support
 
 ***
 
@@ -16,4 +17,3 @@ For immediate changes see the [issues section](https://github.com/Benjadahl/UDPl
 
 * Import/Export themes
 * Homework list
-* Firefox Support
