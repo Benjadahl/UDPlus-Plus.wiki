@@ -10,10 +10,9 @@ For immediate changes see the [issues section](https://github.com/Benjadahl/UDPl
 * Making assignments automatically sort after delivery date
 * Customizable themes [BETA]
 * Firefox Support
+* Import/Export themes
+* Homework list
 
 ***
 
 ### To be Done
-
-* Import/Export themes
-* Homework list
